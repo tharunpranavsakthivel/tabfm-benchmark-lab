@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+pyyaml>=6.0
+streamlit>=1.36
+psutil>=5.9
+joblib>=1.4
+scipy>=1.13
+tabulate

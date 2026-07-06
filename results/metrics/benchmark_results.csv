@@ -1,0 +1,5 @@
+dataset,task,model,n_rows,n_features,train_rows,test_rows,seconds,peak_memory_mb,primary_metric,accuracy,roc_auc,log_loss,brier_score,error
+breast_cancer,classification,LogisticRegression,569,30,426,143,0.04190287506207824,0.5713977813720703,0.9976939203354298,0.986013986013986,0.9976939203354298,0.06786889786254297,0.018066928918066962,
+breast_cancer,classification,RandomForest,569,30,426,143,2.00438249995932,1.1422882080078125,0.9948637316561845,0.958041958041958,0.9948637316561845,0.104549092331391,0.029616550116550115,
+california_housing,regression,Ridge,5000,8,3750,1250,,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,RandomForest,5000,8,3750,1250,,,,,,,,got an unexpected keyword argument 'squared'

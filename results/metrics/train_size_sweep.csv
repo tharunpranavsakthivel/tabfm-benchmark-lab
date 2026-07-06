@@ -1,0 +1,17 @@
+dataset,task,model,train_size,seconds,peak_memory_mb,accuracy,roc_auc,log_loss,brier_score,error
+breast_cancer,classification,LogisticRegression,32,0.03116316720843315,0.1715412139892578,0.965034965034965,0.9960167714884697,0.12341265158236735,0.03150382293939844,
+breast_cancer,classification,RandomForest,32,1.978838250041008,0.6707057952880859,0.916083916083916,0.9889937106918238,0.22705238272787195,0.06379790209790209,
+breast_cancer,classification,LogisticRegression,64,0.035861041862517595,0.168548583984375,0.951048951048951,0.9943396226415094,0.11518607487080422,0.033969238771473155,
+breast_cancer,classification,RandomForest,64,2.01161374989897,0.7087898254394531,0.9370629370629371,0.989098532494759,0.16937781949483346,0.051038228438228445,
+breast_cancer,classification,LogisticRegression,128,0.03386054094880819,0.20384693145751953,0.965034965034965,0.9955974842767296,0.0969556390349736,0.028982672655397838,
+breast_cancer,classification,RandomForest,128,2.0863778749480844,0.7813987731933594,0.9440559440559441,0.9893081761006289,0.13747065191328842,0.04195742035742035,
+california_housing,regression,Ridge,32,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,RandomForest,32,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,Ridge,64,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,RandomForest,64,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,Ridge,128,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,RandomForest,128,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,Ridge,512,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,RandomForest,512,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,Ridge,1024,,,,,,,got an unexpected keyword argument 'squared'
+california_housing,regression,RandomForest,1024,,,,,,,got an unexpected keyword argument 'squared'

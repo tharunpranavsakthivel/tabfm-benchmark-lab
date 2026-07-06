@@ -1,0 +1,8 @@
+[project]
+name = "tabfm-eval-suite"
+version = "0.1.0"
+description = "Benchmark TabFM against classical tabular ML baselines."
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]

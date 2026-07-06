@@ -1,0 +1,4 @@
+# Install after base requirements.
+# TabFM currently supports PyTorch/JAX backends.
+# PyTorch is easier to start with for most local machines.
+tabfm[pytorch]
